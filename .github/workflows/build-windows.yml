@@ -28,9 +28,7 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --onefile --windowed --name "小额超时案件核查工具" "小额超时案件核查工具.py"
-
-      - name: Upload EXE
+          pyinstaller --clean --onefile --console --name "小额超时案件核查工具" "小额超时案件核查工具.py"      - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
           name: 小额超时案件核查工具-Windows
